@@ -1,0 +1,6 @@
+PASS: 20 nonoverlapping VLSM allocations; all boundaries, masks, capacity and gateways correct.
+PASS: 158 wired endpoints, 45 lab PCs, 43 printers, 13 APs and all six floors.
+PASS: 9 floor access switches; 205 cable links; no duplicated port assignments; endpoint access VLANs match configurations.
+PASS: 84 static or reserved device addresses checked; no address collisions.
+PASS: eight DHCP pools, gateway/static exclusions and current client capacity verified.
+LIMITATION: IOS command support, routing, wireless, security enforcement and connectivity require actual Packet Tracer testing.

@@ -1,0 +1,206 @@
+Device A,Port A,Device B,Port B,Medium,Purpose
+BLDGA-F1-SW1,Gi0/1,BLDGA-DIST1,Fa0/1,Copper straight-through,Trunk
+BLDGA-F1-SW1,Fa0/1,LAB-A-PC01,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/2,LAB-A-PC02,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/3,LAB-A-PC03,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/4,LAB-A-PC04,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/5,LAB-A-PC05,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/6,LAB-A-PC06,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/7,LAB-A-PC07,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/8,LAB-A-PC08,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/9,LAB-A-PC09,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/10,LAB-A-PC10,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/11,LAB-A-PC11,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/12,LAB-A-PC12,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/13,LAB-A-PC13,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/14,LAB-A-PC14,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/15,LAB-A-PC15,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/16,LAB-A-PC16,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/17,LAB-A-PC17,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/18,LAB-A-PC18,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/19,LAB-A-PC19,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/20,LAB-A-PC20,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/21,A-F1-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/22,A-F1-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/23,A-F1-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW1,Fa0/24,A-F1-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Gi0/1,BLDGA-DIST1,Fa0/2,Copper straight-through,Trunk
+BLDGA-F1-SW2,Fa0/1,A-F1-LECT05-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Fa0/2,A-F1-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/3,A-F1-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/4,A-F1-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/5,A-F1-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/6,A-F1-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/7,A-F1-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/8,A-F1-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/9,A-F1-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F1-SW2,Fa0/10,A-F1-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Fa0/11,A-F1-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Fa0/12,A-F1-OFF06-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Fa0/13,A-F1-OFF06-PRN,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F1-SW2,Fa0/14,A-F1-OFF07-PC,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F1-SW2,Fa0/15,A-F1-OFF07-PRN,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F1-SW2,Fa0/16,A-F1-OFF08-PC,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F1-SW2,Fa0/17,A-F1-OFF08-PRN,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F1-SW2,Fa0/18,A-F1-OFF09-PC,FastEthernet0,Copper straight-through,Access VLAN 81
+BLDGA-F1-SW2,Fa0/19,A-F1-OFF09-PRN,FastEthernet0,Copper straight-through,Access VLAN 81
+BLDGA-F1-SW2,Fa0/20,AP-A-F1-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGA-F1-SW2,Fa0/21,AP-A-F1-02,Port 0,Copper straight-through,Access VLAN 90
+BLDGA-F2-SW1,Gi0/1,BLDGA-DIST1,Fa0/3,Copper straight-through,Trunk
+BLDGA-F2-SW1,Fa0/1,LAB-B-PC01,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/2,LAB-B-PC02,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/3,LAB-B-PC03,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/4,LAB-B-PC04,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/5,LAB-B-PC05,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/6,LAB-B-PC06,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/7,LAB-B-PC07,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/8,LAB-B-PC08,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/9,LAB-B-PC09,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/10,LAB-B-PC10,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/11,A-F2-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/12,A-F2-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/13,A-F2-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/14,A-F2-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/15,A-F2-LECT05-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/16,A-F2-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/17,A-F2-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/18,A-F2-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/19,A-F2-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 10
+BLDGA-F2-SW1,Fa0/20,A-F2-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/21,A-F2-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/22,A-F2-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/23,A-F2-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW1,Fa0/24,A-F2-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW2,Gi0/1,BLDGA-DIST1,Fa0/4,Copper straight-through,Trunk
+BLDGA-F2-SW2,Fa0/1,A-F2-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 20
+BLDGA-F2-SW2,Fa0/2,A-F2-OFF06-PC,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/3,A-F2-OFF06-PRN,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/4,A-F2-OFF07-PC,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/5,A-F2-OFF07-PRN,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/6,A-F2-OFF08-PC,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/7,A-F2-OFF08-PRN,FastEthernet0,Copper straight-through,Access VLAN 70
+BLDGA-F2-SW2,Fa0/8,A-F2-OFF09-PC,FastEthernet0,Copper straight-through,Access VLAN 80
+BLDGA-F2-SW2,Fa0/9,A-F2-OFF09-PRN,FastEthernet0,Copper straight-through,Access VLAN 80
+BLDGA-F2-SW2,Fa0/10,AP-A-F2-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGA-F2-SW2,Fa0/11,AP-A-F2-02,Port 0,Copper straight-through,Access VLAN 90
+BLDGB-F1-SW1,Gi0/1,BLDGB-DIST1,Fa0/1,Copper straight-through,Trunk
+BLDGB-F1-SW1,Fa0/1,LAB-C-PC01,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/2,LAB-C-PC02,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/3,LAB-C-PC03,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/4,LAB-C-PC04,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/5,LAB-C-PC05,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/6,LAB-C-PC06,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/7,LAB-C-PC07,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/8,LAB-C-PC08,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/9,LAB-C-PC09,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/10,LAB-C-PC10,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/11,LAB-C-PC11,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/12,LAB-C-PC12,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/13,LAB-C-PC13,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/14,LAB-C-PC14,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/15,LAB-C-PC15,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/16,B-F1-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/17,B-F1-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/18,B-F1-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW1,Fa0/19,B-F1-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW1,Fa0/20,B-F1-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/21,B-F1-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/22,B-F1-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/23,B-F1-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW1,Fa0/24,B-F1-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW2,Gi0/1,BLDGB-DIST1,Fa0/2,Copper straight-through,Trunk
+BLDGB-F1-SW2,Fa0/1,B-F1-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW2,Fa0/2,B-F1-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW2,Fa0/3,B-F1-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F1-SW2,Fa0/4,B-F1-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/5,B-F1-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/6,B-F1-OFF06-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/7,B-F1-OFF06-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/8,B-F1-OFF07-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/9,B-F1-OFF07-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F1-SW2,Fa0/10,AP-B-F1-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGB-F1-SW2,Fa0/11,AP-B-F1-02,Port 0,Copper straight-through,Access VLAN 90
+BLDGB-F2-SW1,Gi0/1,BLDGB-DIST1,Fa0/3,Copper straight-through,Trunk
+BLDGB-F2-SW1,Fa0/1,B-F2-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/2,B-F2-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/3,B-F2-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/4,B-F2-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/5,B-F2-LECT05-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/6,B-F2-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/7,B-F2-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/8,B-F2-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/9,B-F2-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/10,B-F2-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/11,B-F2-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 30
+BLDGB-F2-SW1,Fa0/12,B-F2-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/13,B-F2-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/14,B-F2-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/15,B-F2-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/16,B-F2-OFF06-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/17,B-F2-OFF06-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/18,B-F2-OFF07-PC,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/19,B-F2-OFF07-PRN,FastEthernet0,Copper straight-through,Access VLAN 40
+BLDGB-F2-SW1,Fa0/20,AP-B-F2-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGB-F2-SW1,Fa0/21,AP-B-F2-02,Port 0,Copper straight-through,Access VLAN 90
+BLDGC-F1-SW1,Gi0/1,BLDGC-DIST1,Fa0/1,Copper straight-through,Trunk
+BLDGC-F1-SW1,Fa0/1,C-F1-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/2,C-F1-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/3,C-F1-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/4,C-F1-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/5,C-F1-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/6,C-F1-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/7,C-F1-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/8,C-F1-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/9,C-F1-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/10,C-F1-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F1-SW1,Fa0/11,C-F1-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/12,C-F1-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/13,C-F1-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/14,C-F1-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/15,C-F1-OFF06-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/16,C-F1-OFF06-PRN,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F1-SW1,Fa0/17,AP-C-F1-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGC-F1-SW1,Fa0/18,AP-C-F1-02,Port 0,Copper straight-through,Access VLAN 90
+BLDGC-F2-SW1,Gi0/1,BLDGC-DIST1,Fa0/3,Copper straight-through,Trunk
+BLDGC-F2-SW1,Fa0/1,C-F2-LECT01-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/2,C-F2-LECT02-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/3,C-F2-LECT03-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/4,C-F2-LECT04-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/5,C-F2-OFF01-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/6,C-F2-OFF01-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/7,C-F2-OFF02-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/8,C-F2-OFF02-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/9,C-F2-OFF03-PC,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/10,C-F2-OFF03-PRN,FastEthernet0,Copper straight-through,Access VLAN 50
+BLDGC-F2-SW1,Fa0/11,C-F2-OFF04-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/12,C-F2-OFF04-PRN,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/13,C-F2-OFF05-PC,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/14,C-F2-OFF05-PRN,FastEthernet0,Copper straight-through,Access VLAN 60
+BLDGC-F2-SW1,Fa0/15,AP-C-F2-01,Port 0,Copper straight-through,Access VLAN 90
+BLDGC-F2-SW1,Fa0/16,AP-C-F2-02,Port 0,Copper straight-through,Access VLAN 90
+CORE-SW1,Fa0/5,AP-OUTDOOR-01,Port 0,Copper straight-through,Access VLAN 90
+CORE-SW1,Fa0/1,BLDGA-DIST1,Gi0/1,Copper straight-through,"Trunk VLAN 90,201"
+BLDGA-DIST1,Gi0/2,BLDGA-RTR1,Gi0/0,Copper straight-through,802.1Q router trunk
+CORE-SW1,Gi0/1,BLDGB-DIST1,Gi0/1,Copper in PT; fiber preferred for inter-building,"Trunk VLAN 90,202"
+BLDGB-DIST1,Gi0/2,BLDGB-RTR1,Gi0/0,Copper straight-through,802.1Q router trunk
+CORE-SW1,Gi0/2,BLDGC-DIST1,Gi0/1,Copper in PT; fiber preferred for inter-building,"Trunk VLAN 90,203"
+BLDGC-DIST1,Gi0/2,BLDGC-RTR1,Gi0/0,Copper straight-through,802.1Q router trunk
+CORE-SW1,Fa0/2,CORE-RTR1,Gi0/0,Copper straight-through,802.1Q router trunk
+CORE-SW1,Fa0/3,SERVER-SW1,Gi0/1,Copper straight-through,"Trunk VLAN 94,100"
+CORE-RTR1,Gi0/1,CAMPUS-FW1,Gi0/0,Copper crossover or Auto,Routed /30
+CAMPUS-FW1,Gi0/1,ISP-RTR1,Gi0/0,Copper crossover or Auto,Outside /30
+CAMPUS-FW1,Gi0/2,DMZ-SW1,Gi0/1,Copper straight-through,DMZ access
+ISP-RTR1,Gi0/1,INTERNET-SW1,Gi0/1,Copper straight-through,External LAN
+SERVER-SW1,Fa0/1,APP-SRV1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/2,APP-SRV2,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/3,FILE-SRV1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/4,BACKUP-SRV1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/5,PRINT-SRV1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/6,NAS1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/7,DNS-SRV1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/8,IDS-IPS1,FastEthernet0,Copper straight-through,Access VLAN 100
+SERVER-SW1,Fa0/9,KMS1,FastEthernet0,Copper straight-through,Access VLAN 100
+DMZ-SW1,Fa0/1,WEB-DMZ1,FastEthernet0,Copper straight-through,Access VLAN 110
+DMZ-SW1,Fa0/2,PROXY-DMZ1,FastEthernet0,Copper straight-through,Access VLAN 110
+INTERNET-SW1,Fa0/1,EXT-HOST1,FastEthernet0,Copper straight-through,External LAN
+INTERNET-SW1,Fa0/2,EXT-SRV1,FastEthernet0,Copper straight-through,External LAN
