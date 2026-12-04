@@ -1,0 +1,90 @@
+enable
+configure terminal
+hostname INTERNET-SW1
+no ip domain-lookup
+interface Gi0/1
+ switchport mode access
+ switchport access vlan 1
+ no shutdown
+ exit
+interface Fa0/1
+ switchport mode access
+ switchport access vlan 1
+ spanning-tree portfast
+ no shutdown
+ exit
+interface Fa0/2
+ switchport mode access
+ switchport access vlan 1
+ spanning-tree portfast
+ no shutdown
+ exit
+interface Fa0/3
+ shutdown
+ exit
+interface Fa0/4
+ shutdown
+ exit
+interface Fa0/5
+ shutdown
+ exit
+interface Fa0/6
+ shutdown
+ exit
+interface Fa0/7
+ shutdown
+ exit
+interface Fa0/8
+ shutdown
+ exit
+interface Fa0/9
+ shutdown
+ exit
+interface Fa0/10
+ shutdown
+ exit
+interface Fa0/11
+ shutdown
+ exit
+interface Fa0/12
+ shutdown
+ exit
+interface Fa0/13
+ shutdown
+ exit
+interface Fa0/14
+ shutdown
+ exit
+interface Fa0/15
+ shutdown
+ exit
+interface Fa0/16
+ shutdown
+ exit
+interface Fa0/17
+ shutdown
+ exit
+interface Fa0/18
+ shutdown
+ exit
+interface Fa0/19
+ shutdown
+ exit
+interface Fa0/20
+ shutdown
+ exit
+interface Fa0/21
+ shutdown
+ exit
+interface Fa0/22
+ shutdown
+ exit
+interface Fa0/23
+ shutdown
+ exit
+interface Fa0/24
+ shutdown
+ exit
+
+end
+write memory

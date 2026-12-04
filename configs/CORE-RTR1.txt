@@ -1,0 +1,82 @@
+enable
+configure terminal
+hostname CORE-RTR1
+no ip domain-lookup
+interface Gi0/0
+ no shutdown
+ exit
+ip access-list extended USERS-90
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.90
+ encapsulation dot1Q 90
+ ip address 10.50.0.1 255.255.254.0
+ ip access-group USERS-90 in
+ exit
+ip dhcp excluded-address 10.50.0.1 10.50.0.14
+ip dhcp pool VLAN90
+ network 10.50.0.0 255.255.254.0
+ default-router 10.50.0.1
+ dns-server 10.50.3.40
+ exit
+interface Gi0/0.94
+ encapsulation dot1Q 94
+ ip address 10.50.3.161 255.255.255.240
+ exit
+interface Gi0/0.100
+ encapsulation dot1Q 100
+ ip address 10.50.3.33 255.255.255.224
+ exit
+interface Gi0/0.201
+ encapsulation dot1Q 201
+ ip address 10.50.3.193 255.255.255.252
+ exit
+interface Gi0/0.202
+ encapsulation dot1Q 202
+ ip address 10.50.3.197 255.255.255.252
+ exit
+interface Gi0/0.203
+ encapsulation dot1Q 203
+ ip address 10.50.3.201 255.255.255.252
+ exit
+interface Gi0/1
+ ip address 10.50.3.205 255.255.255.252
+ no shutdown
+ exit
+ip route 10.50.3.176 255.255.255.240 10.50.3.206
+ip route 10.50.0.0 255.255.0.0 Null0 250
+ip route 0.0.0.0 0.0.0.0 10.50.3.206
+router ospf 1
+ router-id 1.1.1.1
+ passive-interface default
+ no passive-interface Gi0/0.201
+ no passive-interface Gi0/0.202
+ no passive-interface Gi0/0.203
+ network 10.50.0.0 0.0.1.255 area 0
+ network 10.50.3.160 0.0.0.15 area 0
+ network 10.50.3.32 0.0.0.31 area 0
+ network 10.50.3.192 0.0.0.3 area 0
+ network 10.50.3.196 0.0.0.3 area 0
+ network 10.50.3.200 0.0.0.3 area 0
+ default-information originate
+ exit
+access-list 10 permit 10.50.3.96 0.0.0.15
+line vty 0 4
+ access-class 10 in
+ login local
+ transport input ssh
+ exit
+
+end
+write memory

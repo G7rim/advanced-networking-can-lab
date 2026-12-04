@@ -1,0 +1,26 @@
+digraph Campus { graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.25", ranksep="0.55", fontname="Arial", label="Campus Area Network | Logical topology", labelloc=t, fontsize=24]; node [shape=box, style="rounded,filled", fillcolor="#f2f6fa", color="#46617d", fontname="Arial", fontsize=10]; edge [color="#5a7188", fontname="Arial", fontsize=9];
+EXT [label="Simulated Internet
+External PC + HTTP server"]; ISP [label="ISP-RTR1"]; FW [label="CAMPUS-FW1
+3-zone router firewall | NAT/PAT", fillcolor="#fff0e3"]; DMZ [label="DMZ-SW1
+WEB-DMZ1 + PROXY-DMZ1", fillcolor="#fff0e3"]; CR [label="CORE-RTR1
+OSPF area 0 | Wi-Fi gateway"]; CS [label="CORE-SW1
+Campus backbone"]; SS [label="SERVER-SW1
+2 app, 2 file, print, NAS, DNS, IDS/IPS, KMS
+UPS representation",fillcolor="#e5f3e8"]; OUT [label="Outdoor common area
+AP-OUTDOOR-01 + laptop",fillcolor="#e5f3e8"]; EXT -> ISP -> FW -> CR -> CS; FW -> DMZ; CS -> SS; CS -> OUT;
+subgraph cluster_A { label="Building A"; color="#a3b3c3"; style=rounded; AD [label="BLDGA-DIST1"]; AR [label="BLDGA-RTR1\nOSPF / VLAN gateways"]; AD -> AR [dir=none,label="802.1Q"];
+AF1 [label="Floor 1 closet: 2 switch(es)\n34 PCs | 9 printers | 2 APs"]; AD -> AF1;
+AF2 [label="Floor 2 closet: 2 switch(es)\n24 PCs | 9 printers | 2 APs"]; AD -> AF2;
+}
+CS -> AD [label="VLAN 90 + 201\nlocal trunk"];
+subgraph cluster_B { label="Building B"; color="#a3b3c3"; style=rounded; BD [label="BLDGB-DIST1"]; BR [label="BLDGB-RTR1\nOSPF / VLAN gateways"]; BD -> BR [dir=none,label="802.1Q"];
+BF1 [label="Floor 1 closet: 2 switch(es)\n26 PCs | 7 printers | 2 APs"]; BD -> BF1;
+BF2 [label="Floor 2 closet: 1 switch(es)\n12 PCs | 7 printers | 2 APs"]; BD -> BF2;
+}
+CS -> BD [label="VLAN 90 + 202\nfiber preferred"];
+subgraph cluster_C { label="Building C"; color="#a3b3c3"; style=rounded; CD [label="BLDGC-DIST1"]; CR [label="BLDGC-RTR1\nOSPF / VLAN gateways"]; CD -> CR [dir=none,label="802.1Q"];
+CF1 [label="Floor 1 closet: 1 switch(es)\n10 PCs | 6 printers | 2 APs"]; CD -> CF1;
+CF2 [label="Floor 2 closet: 1 switch(es)\n9 PCs | 5 printers | 2 APs"]; CD -> CF2;
+}
+CS -> CD [label="VLAN 90 + 203\nfiber preferred"];
+}

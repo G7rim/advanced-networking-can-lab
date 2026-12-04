@@ -1,0 +1,134 @@
+enable
+configure terminal
+hostname BLDGA-RTR1
+no ip domain-lookup
+interface Gi0/0
+ no shutdown
+ exit
+ip access-list extended USERS-10
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.10
+ encapsulation dot1Q 10
+ ip address 10.50.2.1 255.255.255.192
+ ip access-group USERS-10 in
+ exit
+ip dhcp excluded-address 10.50.2.1 10.50.2.7
+ip dhcp pool VLAN10
+ network 10.50.2.0 255.255.255.192
+ default-router 10.50.2.1
+ dns-server 10.50.3.40
+ exit
+ip access-list extended USERS-20
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.20
+ encapsulation dot1Q 20
+ ip address 10.50.2.65 255.255.255.192
+ ip access-group USERS-20 in
+ exit
+ip dhcp excluded-address 10.50.2.65 10.50.2.70
+ip dhcp pool VLAN20
+ network 10.50.2.64 255.255.255.192
+ default-router 10.50.2.65
+ dns-server 10.50.3.40
+ exit
+ip access-list extended USERS-70
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.70
+ encapsulation dot1Q 70
+ ip address 10.50.3.65 255.255.255.240
+ ip access-group USERS-70 in
+ exit
+ip dhcp excluded-address 10.50.3.65 10.50.3.70
+ip dhcp pool VLAN70
+ network 10.50.3.64 255.255.255.240
+ default-router 10.50.3.65
+ dns-server 10.50.3.40
+ exit
+ip access-list extended SANDBOX-IN
+ permit udp any eq 68 any eq 67
+ permit icmp any host 10.50.3.81 echo
+ permit udp any host 10.50.3.40 eq 53
+ permit tcp any host 10.50.3.40 eq 53
+ deny ip any 10.50.0.0 0.0.255.255
+ permit ip any any
+ exit
+interface Gi0/0.80
+ encapsulation dot1Q 80
+ ip address 10.50.3.81 255.255.255.240
+ ip access-group SANDBOX-IN in
+ exit
+ip dhcp excluded-address 10.50.3.81 10.50.3.82
+ip dhcp pool VLAN80
+ network 10.50.3.80 255.255.255.240
+ default-router 10.50.3.81
+ dns-server 10.50.3.40
+ exit
+interface Gi0/0.81
+ encapsulation dot1Q 81
+ ip address 10.50.3.97 255.255.255.240
+ exit
+interface Gi0/0.91
+ encapsulation dot1Q 91
+ ip address 10.50.3.113 255.255.255.240
+ exit
+interface Gi0/0.201
+ encapsulation dot1Q 201
+ ip address 10.50.3.194 255.255.255.252
+ exit
+router ospf 1
+ router-id 2.2.2.2
+ passive-interface default
+ no passive-interface Gi0/0.201
+ network 10.50.2.0 0.0.0.63 area 0
+ network 10.50.2.64 0.0.0.63 area 0
+ network 10.50.3.64 0.0.0.15 area 0
+ network 10.50.3.80 0.0.0.15 area 0
+ network 10.50.3.96 0.0.0.15 area 0
+ network 10.50.3.112 0.0.0.15 area 0
+ network 10.50.3.192 0.0.0.3 area 0
+ exit
+access-list 10 permit 10.50.3.96 0.0.0.15
+line vty 0 4
+ access-class 10 in
+ login local
+ transport input ssh
+ exit
+
+end
+write memory

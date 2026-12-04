@@ -1,0 +1,121 @@
+enable
+configure terminal
+hostname BLDGB-DIST1
+no ip domain-lookup
+vlan 30
+ name ENGINEERING
+ exit
+vlan 40
+ name MATHEMATICS_AND_SCIENCE
+ exit
+vlan 90
+ name CAMPUS_WI-FI
+ exit
+vlan 92
+ name BUILDING_B_MANAGEMENT
+ exit
+vlan 202
+ name CORE_B_TRANSIT
+ exit
+interface Gi0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 90,202
+ no shutdown
+ exit
+interface Gi0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40,92,202
+ no shutdown
+ exit
+interface vlan 92
+ ip address 10.50.3.130 255.255.255.240
+ no shutdown
+ exit
+ip default-gateway 10.50.3.129
+access-list 10 permit 10.50.3.96 0.0.0.15
+line vty 0 4
+ access-class 10 in
+ login local
+ transport input ssh
+ exit
+interface Fa0/1
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40,90,92
+ no shutdown
+ exit
+interface Fa0/2
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40,90,92
+ no shutdown
+ exit
+interface Fa0/3
+ switchport mode trunk
+ switchport trunk allowed vlan 30,40,90,92
+ no shutdown
+ exit
+interface Fa0/4
+ shutdown
+ exit
+interface Fa0/5
+ shutdown
+ exit
+interface Fa0/6
+ shutdown
+ exit
+interface Fa0/7
+ shutdown
+ exit
+interface Fa0/8
+ shutdown
+ exit
+interface Fa0/9
+ shutdown
+ exit
+interface Fa0/10
+ shutdown
+ exit
+interface Fa0/11
+ shutdown
+ exit
+interface Fa0/12
+ shutdown
+ exit
+interface Fa0/13
+ shutdown
+ exit
+interface Fa0/14
+ shutdown
+ exit
+interface Fa0/15
+ shutdown
+ exit
+interface Fa0/16
+ shutdown
+ exit
+interface Fa0/17
+ shutdown
+ exit
+interface Fa0/18
+ shutdown
+ exit
+interface Fa0/19
+ shutdown
+ exit
+interface Fa0/20
+ shutdown
+ exit
+interface Fa0/21
+ shutdown
+ exit
+interface Fa0/22
+ shutdown
+ exit
+interface Fa0/23
+ shutdown
+ exit
+interface Fa0/24
+ shutdown
+ exit
+
+end
+write memory

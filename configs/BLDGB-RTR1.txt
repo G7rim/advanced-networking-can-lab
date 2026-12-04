@@ -1,0 +1,83 @@
+enable
+configure terminal
+hostname BLDGB-RTR1
+no ip domain-lookup
+interface Gi0/0
+ no shutdown
+ exit
+ip access-list extended USERS-30
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.30
+ encapsulation dot1Q 30
+ ip address 10.50.2.129 255.255.255.192
+ ip access-group USERS-30 in
+ exit
+ip dhcp excluded-address 10.50.2.129 10.50.2.136
+ip dhcp pool VLAN30
+ network 10.50.2.128 255.255.255.192
+ default-router 10.50.2.129
+ dns-server 10.50.3.40
+ exit
+ip access-list extended USERS-40
+ permit udp any eq 68 any eq 67
+ deny ip any 10.50.3.80 0.0.0.15
+ deny ip any 10.50.3.96 0.0.0.15
+ deny ip any 10.50.3.112 0.0.0.15
+ deny ip any 10.50.3.128 0.0.0.15
+ deny ip any 10.50.3.144 0.0.0.15
+ deny ip any 10.50.3.160 0.0.0.15
+ deny ip any 10.50.3.192 0.0.0.3
+ deny ip any 10.50.3.196 0.0.0.3
+ deny ip any 10.50.3.200 0.0.0.3
+ deny ip any 10.50.3.204 0.0.0.3
+ permit ip any any
+ exit
+interface Gi0/0.40
+ encapsulation dot1Q 40
+ ip address 10.50.2.193 255.255.255.224
+ ip access-group USERS-40 in
+ exit
+ip dhcp excluded-address 10.50.2.193 10.50.2.200
+ip dhcp pool VLAN40
+ network 10.50.2.192 255.255.255.224
+ default-router 10.50.2.193
+ dns-server 10.50.3.40
+ exit
+interface Gi0/0.92
+ encapsulation dot1Q 92
+ ip address 10.50.3.129 255.255.255.240
+ exit
+interface Gi0/0.202
+ encapsulation dot1Q 202
+ ip address 10.50.3.198 255.255.255.252
+ exit
+router ospf 1
+ router-id 3.3.3.3
+ passive-interface default
+ no passive-interface Gi0/0.202
+ network 10.50.2.128 0.0.0.63 area 0
+ network 10.50.2.192 0.0.0.31 area 0
+ network 10.50.3.128 0.0.0.15 area 0
+ network 10.50.3.196 0.0.0.3 area 0
+ exit
+access-list 10 permit 10.50.3.96 0.0.0.15
+line vty 0 4
+ access-class 10 in
+ login local
+ transport input ssh
+ exit
+
+end
+write memory
